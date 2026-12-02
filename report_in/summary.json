@@ -8,13 +8,13 @@
   "avg_win": 9.02,
   "avg_loss": -6.57,
   "avg_max_profit": 10.53,
-  "avg_max_drawdown": 3.39,
-  "reentry_total": 185,
+  "avg_max_drawdown": 3.4,
+  "reentry_total": 186,
   "reentry_closed": 176,
   "reentry_wins": 74,
   "reentry_win_rate": 42.0,
   "reentry_reversal_exits": 99,
   "reentry_avg_pnl": 0.71,
-  "reentry_pending": 9,
-  "generated_at": "2026-12-02T04:04:51.111656Z"
+  "reentry_pending": 10,
+  "generated_at": "2026-12-02T04:26:09.508413Z"
 }
