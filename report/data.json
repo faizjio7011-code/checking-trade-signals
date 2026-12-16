@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:51:44.209832Z",
+  "generatedAt": "2026-12-16T09:36:41.063463Z",
   "trades": [
     {
       "date": "2026-06-25",
@@ -14714,10 +14714,10 @@
       "exitPrice": "",
       "maxProfit": 12.27,
       "maxDrawdown": 6.85,
-      "daysHeld": 97,
+      "daysHeld": 98,
       "pnl": "",
-      "lastPrice": 46.08,
-      "lastDate": "2026-12-14",
+      "lastPrice": 45.36,
+      "lastDate": "2026-12-15",
       "reentryDate": "",
       "reentrySide": "",
       "reentryEntry": "",
