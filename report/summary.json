@@ -1,8 +1,8 @@
 {
-  "total": 1131,
+  "total": 1135,
   "tp_hits": 536,
   "sl_hits": 528,
-  "open": 67,
+  "open": 71,
   "win_rate": 50.4,
   "avg_pnl": 1.18,
   "avg_win": 9.78,
@@ -14,7 +14,7 @@
   "reentry_wins": 195,
   "reentry_win_rate": 38.2,
   "reentry_reversal_exits": 305,
-  "reentry_avg_pnl": 0.03,
+  "reentry_avg_pnl": 0.02,
   "reentry_pending": 14,
-  "generated_at": "2026-12-18T16:30:51.150494Z"
+  "generated_at": "2026-12-18T21:44:29.456316Z"
 }
