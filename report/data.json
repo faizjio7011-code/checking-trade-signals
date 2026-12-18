@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:44:28.327043Z",
+  "generatedAt": "2026-12-18T00:55:20.976010Z",
   "trades": [
     {
       "date": "2026-06-25",
@@ -30588,7 +30588,7 @@
       "status": "TP Hit",
       "exitDate": "2026-12-17",
       "exitPrice": 241.19,
-      "maxProfit": 16.93,
+      "maxProfit": 16.9,
       "maxDrawdown": 4.78,
       "daysHeld": 8,
       "pnl": 9.89,
@@ -31073,7 +31073,7 @@
       "reentryDate": "2026-12-17",
       "reentrySide": "Green",
       "reentryEntry": 51.14,
-      "reentrySL": 44.5905,
+      "reentrySL": 44.5897,
       "reentryTP": 54.7381,
       "reentryInvalidation": 45.27,
       "reentryStatus": "Open",
