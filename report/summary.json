@@ -1,20 +1,20 @@
 {
-  "total": 1183,
+  "total": 1193,
   "tp_hits": 552,
   "sl_hits": 532,
-  "open": 99,
+  "open": 109,
   "win_rate": 50.9,
   "avg_pnl": 1.29,
   "avg_win": 9.81,
   "avg_loss": -7.54,
-  "avg_max_profit": 8.68,
-  "avg_max_drawdown": 6.39,
+  "avg_max_profit": 8.69,
+  "avg_max_drawdown": 6.29,
   "reentry_total": 529,
   "reentry_closed": 517,
   "reentry_wins": 198,
   "reentry_win_rate": 38.3,
   "reentry_reversal_exits": 308,
-  "reentry_avg_pnl": 0.03,
+  "reentry_avg_pnl": 0.04,
   "reentry_pending": 12,
-  "generated_at": "2026-12-24T17:27:10.179064Z"
+  "generated_at": "2026-12-24T21:46:15.233817Z"
 }
